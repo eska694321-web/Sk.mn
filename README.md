@@ -1,0 +1,2 @@
+# Sk.mn
+Hovd barbershop 
